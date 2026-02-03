@@ -1,0 +1,10 @@
+# RepoRx - GitHub repository health diagnostics
+# Python >=3.11
+
+streamlit>=1.28.0
+PyGithub>=2.1.0
+python-dotenv>=1.0.0
+transformers>=4.30.0
+torch>=2.0.0
+pandas>=2.0.0
+plotly>=5.15.0
